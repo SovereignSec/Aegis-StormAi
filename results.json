@@ -1,0 +1,68 @@
+[
+    {
+        "timestamp": "2026-07-07 11:53:28.119370",
+        "target": "google.com",
+        "module": "geo",
+        "result": "Country: United Kingdom\nCity: London\nISP: Google LLC"
+    },
+    {
+        "timestamp": "2026-07-07 11:55:23.550292",
+        "target": "google.com",
+        "module": "reporter",
+        "result": "\n=== Aegis-Storm Intelligence Report for google.com ===\n\n[Module]: geo\n[Time]: 2026-07-07 11:53:28.119370\n[Data]: Country: United Kingdom\nCity: London\nISP: Google LLC\n------------------------------"
+    },
+    {
+        "timestamp": "2026-07-07 11:57:49.567383",
+        "target": "google.com",
+        "module": "dorking",
+        "result": "[*] Generating Advanced Search Dorks for: google.com\n\n[>] site:google.com filetype:pdf\n[Link]: https://www.google.com/search?q=site%3Agoogle.com+filetype%3Apdf\n\n[>] site:google.com filetype:log\n[Link]: https://www.google.com/search?q=site%3Agoogle.com+filetype%3Alog\n\n[>] site:google.com intitle:index.of\n[Link]: https://www.google.com/search?q=site%3Agoogle.com+intitle%3Aindex.of\n\n[>] site:google.com ext:env OR ext:sql OR ext:xml\n[Link]: https://www.google.com/search?q=site%3Agoogle.com+ext%3Aenv+OR+ext%3Asql+OR+ext%3Axml\n\n[>] site:google.com inurl:admin OR inurl:config\n[Link]: https://www.google.com/search?q=site%3Agoogle.com+inurl%3Aadmin+OR+inurl%3Aconfig\n"
+    },
+    {
+        "timestamp": "2026-07-07 11:59:49.745640",
+        "target": "google.com",
+        "module": "all_in_one",
+        "result": "[*] Starting Full Auto-Scan for: google.com\n\n--- WHOIS REPORT ---\n{\n  \"domain_name\": \"GOOGLE.COM\",\n  \"registrar\": \"MarkMonitor, Inc.\",\n  \"registrar_url\": \"http://www.markmonitor.com\",\n  \"reseller\": null,\n  \"whois_server\": \"whois.markmonitor.com\",\n  \"referral_url\": null,\n  \"updated_date\": [\n    \"2019-09-09 15:39:04+00:00\",\n    \"2024-08-02 02:17:33+00:00\"\n  ],\n  \"creation_date\": [\n    \"1997-09-15 04:00:00+00:00\",\n    \"1997-09-15 07:00:00+00:00\"\n  ],\n  \"expiration_date\": [\n    \"2028-09-14 04:00:00+00:00\",\n    \"2028-09-13 07:00:00+00:00\"\n  ],\n  \"name_servers\": [\n    \"NS1.GOOGLE.COM\",\n    \"NS2.GOOGLE.COM\",\n    \"NS3.GOOGLE.COM\",\n    \"NS4.GOOGLE.COM\"\n  ],\n  \"status\": [\n    \"clientDeleteProhibited https://icann.org/epp#clientDeleteProhibited\",\n    \"clientTransferProhibited https://icann.org/epp#clientTransferProhibited\",\n    \"clientUpdateProhibited https://icann.org/epp#clientUpdateProhibited\",\n    \"serverDeleteProhibited https://icann.org/epp#serverDeleteProhibited\",\n    \"serverTransferProhibited https://icann.org/epp#serverTransferProhibited\",\n    \"serverUpdateProhibited https://icann.org/epp#serverUpdateProhibited\",\n    \"clientUpdateProhibited (https://www.icann.org/epp#clientUpdateProhibited)\",\n    \"clientTransferProhibited (https://www.icann.org/epp#clientTransferProhibited)\",\n    \"clientDeleteProhibited (https://www.icann.org/epp#clientDeleteProhibited)\",\n    \"serverUpdateProhibited (https://www.icann.org/epp#serverUpdateProhibited)\",\n    \"serverTransferProhibited (https://www.icann.org/epp#serverTransferProhibited)\",\n    \"serverDeleteProhibited (https://www.icann.org/epp#serverDeleteProhibited)\"\n  ],\n  \"emails\": [\n    \"abusecomplaints@markmonitor.com\",\n    \"whoisrequest@markmonitor.com\"\n  ],\n  \"dnssec\": \"unsigned\",\n  \"name\": null,\n  \"org\": \"Google LLC\",\n  \"address\": null,\n  \"city\": null,\n  \"state\": null,\n  \"registrant_postal_code\": null,\n  \"country\": \"US\",\n  \"tech_name\": null,\n  \"tech_org\": null,\n  \"admin_name\": null,\n  \"admin_org\": null\n}\n\n--- SUBDOMAIN REPORT ---\nhttp://www.google.com\nhttp://mail.google.com\nhttp://admin.google.com\nhttp://blog.google.com\n\n--- GEO REPORT ---\nCountry: United States\nCity: Mountain View\nISP: Google LLC\n"
+    },
+    {
+        "timestamp": "2026-07-07 12:03:58.287721",
+        "target": "google.com",
+        "module": "port_scan",
+        "result": "[*] Scanning ports for: google.com\n[+] Port 80: OPEN\n[+] Port 443: OPEN\n"
+    },
+    {
+        "timestamp": "2026-07-07 17:50:56.140127",
+        "target": "Google Dorking",
+        "module": "shodan_intel",
+        "result": "--- SHODAN INTEL FOR: Google Dorking ---\n[-] Failed to fetch Shodan data: Expecting value: line 1 column 1 (char 0)\n"
+    },
+    {
+        "timestamp": "2026-07-07 17:52:56.165753",
+        "target": "google.com",
+        "module": "shodan_intel",
+        "result": "--- SHODAN INTEL FOR: google.com ---\n[-] Error: Invalid IP\n"
+    },
+    {
+        "timestamp": "2026-07-07 17:53:31.167228",
+        "target": "\u200b8.8.8.8",
+        "module": "shodan_intel",
+        "result": "--- SHODAN INTEL FOR: \u200b8.8.8.8 ---\n[-] Failed to fetch Shodan data: Expecting value: line 1 column 1 (char 0)\n"
+    },
+    {
+        "timestamp": "2026-07-07 18:11:50.767999",
+        "target": "\u200b8.8.8.8",
+        "module": "whois",
+        "result": "Error: Whois command returned no output"
+    },
+    {
+        "timestamp": "2026-07-07 18:11:51.203303",
+        "target": "\u200b8.8.8.8",
+        "module": "subdomain",
+        "result": "No subdomains found."
+    },
+    {
+        "timestamp": "2026-07-07 18:14:11.421977",
+        "target": "\u200b8.8.8.8",
+        "module": "port_scan",
+        "result": "[*] Scanning ports for: \u200b8.8.8.8\n[+] Port 53: OPEN\n[+] Port 443: OPEN\n"
+    }
+]

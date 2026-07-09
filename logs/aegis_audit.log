@@ -1,0 +1,5 @@
+[2026-07-07 18:11:50] ACTION: whois | TARGET: ​8.8.8.8
+[2026-07-07 18:11:50] ACTION: subdomain | TARGET: ​8.8.8.8
+[2026-07-07 18:11:50] ACTION: port_scan | TARGET: ​8.8.8.8
+[2026-07-08 02:02:59] ACTION: whois | TARGET: google.com
+[2026-07-08 02:04:12] ACTION: whois | TARGET: google.com
