@@ -1,20 +1,27 @@
-# Aegis-Beast 🛡️
+# Aegis-StormAi 🐺
 
-أداة متكاملة لاستطلاع الشبكات وجمع معلومات النظام، مصممة خصيصاً لبيئة Termux.
+A powerful, all-in-one OSINT and security reconnaissance framework designed for efficiency and speed. Aegis-StormAi helps security researchers and penetration testers automate data gathering and network analysis.
 
-## المميزات
-- 🌐 **فحص الشبكة**: استطلاع الأهداف (Nmap Recon).
-- 📸 **التقاط الميديا**: التقاط صور وتسجيل صوتي للأغراض الأمنية.
-- ⚙️ **ذكاء النظام**: جمع تقارير حالة الجهاز والبطارية.
+## 🚀 Features
+- **Reconnaissance**: Automated subdomain discovery and WHOIS lookup.
+- **Scanning**: Efficient port scanning modules.
+- **OSINT**: Integration with API engines for information gathering.
+- **Dorking**: Advanced search engine dorking capabilities.
+- **Reporting**: Structured data output for analysis.
 
-## التثبيت
+## 🛠️ Installation
+
 ```bash
-git clone [https://github.com/YOUR_USERNAME/Aegis-Beast](https://github.com/YOUR_USERNAME/Aegis-Beast)
-cd Aegis-Beast
+# Clone the repository
+git clone [https://github.com/SovereignSec/Aegis-StormAi.git](https://github.com/SovereignSec/Aegis-StormAi.git)
+
+# Navigate to the directory
+cd Aegis-StormAi
+
+# Install dependencies
 pip install -r requirements.txt
-python aegis_final.py
-​هذه الأداة مصممة لأغراض تعليمية واختبار اختراق مسموح به فقط.
-​يجب استخدام هذه الأداة فقط على الأنظمة والشبكات التي تملك تصريحاً صريحاً باختبارها.
-​لا يتحمل المطور (مؤلف الأداة) أي مسؤولية قانونية عن أي سوء استخدام أو أضرار قد تسببها هذه الأداة.
-​استخدام الأداة ضد أنظمة دون تصريح غير قانوني ومرفوض تماماً.
-*تم التطوير بواسطة: [كريم محمد] | SovereignSec*
+
+# Run the tool
+python main.py This tool is for educational and ethical security testing purposes only. The developer assumes no liability and is not responsible for any misuse or damage caused by this program. Use it responsibly and only on systems you have explicit permission to test.
+​📄 License
+​This project is licensed under the MIT License - see the LICENSE file for details.
